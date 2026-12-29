@@ -1,6 +1,6 @@
 class Card{
   Print() {
-    console.log('card model');
+    console.log('commit to issue');
   }
 }
 
