@@ -1,6 +1,6 @@
 class Card{
   Print() {
-    console.log('new feature is done');
+    console.log('hot fixes');
   }
 }
 
