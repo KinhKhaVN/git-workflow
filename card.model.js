@@ -1,6 +1,6 @@
 class Card{
   Print() {
-    console.log('commit to issue');
+    console.log('new feature is done');
   }
 }
 
